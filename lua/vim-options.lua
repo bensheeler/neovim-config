@@ -14,6 +14,8 @@ vim.keymap.set('n', '<c-h>', ':wincmd h<CR>')
 vim.keymap.set('n', '<c-l>', ':wincmd l<CR>')
 
 vim.keymap.set('n', '<leader>h', ':nohlsearch<CR>')
+require('terminal').setup()
+
 vim.wo.number = true
 vim.wo.relativenumber = true
 vim.opt.ignorecase = true
