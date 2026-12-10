@@ -4,7 +4,7 @@ return {
     dependencies = { "nvim-tree/nvim-web-devicons" },
     opts = {
       options = {
-        theme = "catppuccin-macchiato",
+        theme = "catppuccin-latte",
         globalstatus = true,
         disabled_filetypes = {
           statusline = { "alpha" },
